@@ -1,0 +1,242 @@
+Please share your order id.
+Please share your phone number.
+Please share your registered email address.
+Please share your order id and phone number.
+Please share your order id so that we can check the status.
+Please share your phone number for verification.
+Please share your account number to continue.
+Please share your delivery address with us.
+Please share your order id again.
+Please share your order details with us.
+Please share your feedback after the delivery.
+Please share your complaint id with us.
+Please share your phone number once more.
+Please share your id proof for verification.
+Please share your order id along with a photo of the product.
+Please share your email id for the invoice.
+Please share your pincode so we can check delivery.
+Please share your payment details with the bank.
+Please share your order number and we will help you.
+Please share your concern and we will look into it.
+Please share your phone number registered with the account.
+Please share your order id and we will track the parcel.
+Could you please share your order id?
+Could you please share your phone number?
+Kindly share your order id and phone number.
+Kindly share your registered phone number.
+Kindly share your order id for further assistance.
+Kindly share your email address and account number.
+Share your order id and we will check the status.
+Share your phone number so that our team can call you.
+Share your feedback with us after the call.
+Share your order id again for verification.
+Your order id is shipped from the warehouse.
+Your order id is not valid.
+Your order id is incorrect please check again.
+Your order id has been updated in our system.
+Your order has been shipped.
+Your order has been delivered successfully.
+Your order has been cancelled as requested.
+Your order has been placed successfully.
+Your order has been delayed due to heavy rain.
+Your order has been packed and will be shipped soon.
+Your order is on the way.
+Your order is out for delivery today.
+Your order is ready for pickup at the store.
+Your order is delayed because of a stock issue.
+Your order is being processed by the seller.
+Your order is confirmed and will arrive soon.
+Your order will arrive tomorrow by evening.
+Your order will be delivered within three working days.
+Your order will be shipped within two days.
+Your order will reach you by the end of the week.
+Your order id will be sent to your email.
+Your order was cancelled by the seller.
+Your order was delivered to the security desk.
+Your order can be returned within seven days.
+Your order should arrive by friday.
+Your order total includes the delivery charges.
+Your order contains two items from different sellers.
+Your order status is shown in the app.
+Your refund will be processed within five business days.
+Your refund will be credited to your bank account.
+Your refund will be sent to the original payment method.
+Your refund will arrive in a few days.
+Your refund will arrive within seven working days.
+Your refund will take five to seven business days.
+Your refund will take a few days to show in your account.
+Your refund will be issued after we receive the product.
+Your refund will be initiated once the pickup is complete.
+Your refund will be added to your wallet.
+Your refund will take longer if you paid by cheque.
+Your refund has been initiated.
+Your refund has been processed successfully.
+Your refund has been credited to your account.
+Your refund is on the way.
+Your refund request has been received.
+Your refund request is under review.
+Your refund amount will be shared by email.
+Your replacement will be shipped soon.
+Your replacement will arrive within five days.
+Your replacement has been approved.
+Your complaint has been registered.
+Your complaint id is shared on your phone number.
+Your complaint will be resolved within two days.
+Your ticket has been created.
+Your ticket will be closed after your confirmation.
+Your account has been verified.
+Your account will be activated shortly.
+Your account is locked after too many attempts.
+Your payment has been received.
+Your payment was declined by the bank.
+Your payment will be confirmed in a few minutes.
+Your payment failed because of a network error.
+Your invoice has been sent to your email.
+Your invoice will be shared after delivery.
+Your request has been forwarded to our team.
+Your request will be completed within one day.
+Your phone number has been updated.
+Your phone number is not registered with us.
+Your phone number is linked to this account.
+Your email address has been verified.
+Your delivery address has been changed.
+Your delivery is scheduled for tomorrow morning.
+Your delivery partner will call you before arriving.
+Your parcel has reached the local hub.
+Your parcel will be delivered today.
+Your parcel is delayed due to bad weather.
+Your package has been shipped from our warehouse.
+Your package will arrive in two days.
+Thank you for contacting customer support.
+Thank you for sharing your order id.
+Thank you for your patience.
+Thank you for shopping with us.
+Thank you for your feedback.
+Thank you for reaching out to us.
+Thank you for the update.
+Thank you for choosing our service.
+We apologise for the delay in your order.
+We apologise for the inconvenience caused.
+We are sorry for the trouble you faced.
+We will check the status of your order.
+We will share the tracking id by email.
+We will call you on your registered phone number.
+We will process your refund as soon as possible.
+We will arrange a replacement for you.
+We will escalate your complaint to the senior team.
+We will update you within twenty four hours.
+We have received your request.
+We have shared the tracking id on your phone number.
+We have cancelled your order as requested.
+We have initiated a refund for your order.
+We have sent you a reset link on your email.
+I can help you with your order.
+I can help you track your parcel.
+I can check the status of your refund.
+I can see that your order is delayed.
+I will check the status of your order id.
+I will forward your complaint to the concerned team.
+I have shared the tracking link with you.
+I have updated your phone number.
+I am sorry to hear about your experience.
+I understand your concern about the late delivery.
+Can you share your order id?
+Can you share your phone number?
+Can you please confirm your delivery address?
+Can you confirm the email address on your account?
+Can I have your order id please?
+Can I have your phone number please?
+How can I help you today?
+How may I assist you with your order?
+Where is my order?
+Where is my refund?
+When will my refund arrive?
+When will my order be delivered?
+When will my order id be generated?
+How long will the refund take?
+How do I track my order?
+How do I cancel my order?
+How do I change my delivery address?
+How do I return a damaged product?
+Why is my order delayed?
+Why has my refund not arrived?
+My order has not arrived yet.
+My order id is missing from the email.
+My refund has not been credited.
+My refund is still pending.
+My payment was deducted twice.
+My phone number has changed.
+My order was delivered to the wrong address.
+My order arrived damaged.
+The order id is printed on the invoice.
+The order id is sent to your phone number.
+The order id can be found in the confirmation email.
+The refund will be credited within five business days.
+The refund will take longer during the festival season.
+The product you ordered is out of stock.
+The product has been shipped and will arrive soon.
+The delivery partner could not reach your phone number.
+The tracking id will be shared once the order ships.
+The tracking link is valid for thirty days.
+The package was returned to the warehouse.
+The courier will attempt delivery again tomorrow.
+The customer care team is available all week.
+The customer support team will call you shortly.
+Please check your email for the tracking link.
+Please check your order id and try again.
+Please check the status of your order in the app.
+Please wait while we check your order.
+Please allow two working days for the refund.
+Please allow a few days for the replacement to arrive.
+Please confirm your phone number and email address.
+Please confirm your delivery address once more.
+Please provide your order id and registered phone number.
+Please provide your complaint id for reference.
+Please provide a photo of the damaged product.
+Please keep your order id handy while calling.
+Please contact customer support for further help.
+Please visit our website to track your order.
+Please update the app to the latest version.
+Please try again after some time.
+Please do not share your password with anyone.
+Please do not share your card details over the phone.
+Please enter your order id in the box.
+Please enter the code sent to your phone number.
+Please click the link to reset your password.
+Please log in to your account to view your orders.
+Please contact the bank if the refund does not arrive.
+Please rate your experience after the call.
+Please note that refunds take a few days.
+Please note that your order id is required for returns.
+Please be assured that we are looking into your order.
+Our team will contact you shortly.
+Our team is working on your refund.
+Our executive will call you on your phone number.
+Our warehouse is closed on sundays.
+Our delivery partner will contact you before delivery.
+You can track your order in the app.
+You can cancel your order before it is shipped.
+You can return the product within seven days.
+You can use your order id to track the parcel.
+You can reach us by phone or email.
+You will receive an email once the order ships.
+You will receive a call from our executive.
+You will receive your refund within five working days.
+You will get a message when the order is out for delivery.
+You have successfully cancelled your order.
+You have been charged only once for this order.
+Your wallet balance will be updated shortly.
+Your coupon code has expired.
+Your exchange request has been accepted.
+Your return pickup is scheduled for tomorrow.
+Your return has been received at the warehouse.
+Your return request has been rejected as the window has closed.
+Your subscription will renew next month.
+Your subscription has been cancelled.
+Your query has been resolved.
+Your query will be answered within one working day.
+Your feedback helps us improve our service.
+Your order id and phone number are required for verification.
+Your order id is required to process the refund.
+Your phone number is required to complete the verification.
+Your id proof is required to collect the parcel.
